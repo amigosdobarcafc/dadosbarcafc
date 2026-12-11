@@ -4215,5 +4215,53 @@
       }
     },
     "destaques": {}
+  },
+  {
+    "data": "2026-12-10",
+    "presentes": [
+      "Alex Gabbia",
+      "Felipe Furquim",
+      "Gustavo Ortiz",
+      "Hericky Padilha",
+      "Kaue Nazario",
+      "Mateus Lopes",
+      "Rodrigo Ribeiro",
+      "Ronaldo Luiz"
+    ],
+    "estatisticas": {
+      "Alex Gabbia": {
+        "gols": 6,
+        "assists": 3
+      },
+      "Felipe Furquim": {
+        "gols": 6,
+        "assists": 3
+      },
+      "Gustavo Ortiz": {
+        "gols": 4,
+        "assists": 0
+      },
+      "Hericky Padilha": {
+        "gols": 3,
+        "assists": 2
+      },
+      "Kaue Nazario": {
+        "gols": 4,
+        "assists": 5
+      },
+      "Mateus Lopes": {
+        "gols": 5,
+        "assists": 0
+      },
+      "Rodrigo Ribeiro": {
+        "gols": 1,
+        "assists": 1
+      },
+      "Ronaldo Luiz": {
+        "gols": 1,
+        "assists": 2
+      }
+    },
+    "destaques": {}
   }
 ]
